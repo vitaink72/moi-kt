@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+    <style>
+
+body {font-family: sans-serif;
+}        
+
+header {
+    background: black;
+    padding: 20px;
+
+}
+
+.glavnaia, .poch {
+    color: aliceblue;
+background: black;
+height: 900px;
+text-align: center;
+ display: flex;
+    flex-direction: column;
+justify-content: center; 
+margin: 20px;
+padding: 30px;
+border-radius: 15px;
+}
+
+.kart {
+display: flex;
+ justify-content: space-between;
+align-items: center;
+ height: 1000px;
+ background: rgb(255, 255, 255);
+
+
+}
+
+ .kart1, .kart2,.kart3 {width: 500px;
+height: 900px;
+background: rgb(255, 255, 255);
+margin: 20px;
+padding: 30px;
+text-align: center;
+border-radius: 15px;
+border: 2px solid black;
+}
+
+footer {
+color: aliceblue;
+background: rgb(0, 0, 0);
+padding: 30px;
+
+}
+
+h3 { color: brown;
+    font-size: 2rem;
+    padding: 0px 20px 10px 30px;
+
+}
+
+h4 {
+color: aliceblue;
+    background: black;
+    padding: 10px;
+   border-radius: 15px;
+
+
+}
+a { color: aliceblue;
+    background: black;
+    padding: 13px;
+   border-radius: 15px;
+
+}
+ul {  text-align: left;
+    font-size: 20px;
+padding: 20px 0px 0px 30px;
+
+
+
+}
+
+    </style>
+</head>
+<body>
+   <header>
+    <nav>
+            <a href="#glavnaia">Главная</a>
+            <a href="#kursi">Курсы</a>
+            <a href="#why">Почему HTML важен</a>
+    </nav>
+
+
+   </header>
+   <div  class="glavnaia" id="glavnaia">
+    <h1>Основы HTML</h1>
+    <p>&#60;/&#62;</p>
+    <p>Изучи язык разметки, который лежит в основе всех веб-страниц Начни создавать сайты уже сегодня</p>
+   </div>
+<div class="kart" id="kursi">
+    <div class= kart1 >
+        <h2>Базовый HTML</h2>
+        <h4>Для начинающих</h4>
+<img src="https://avatars.mds.yandex.net/get-yapic/50595/uf7nLC66RYGL2QPJdxPqTDza3dc-1/orig" width="500px">
+        <ul>
+<li>Основные теги и атрибуты</li>
+<li>Создание первой веб-страницы</li>
+<li>Работа с текстом и изображениями</li>
+        </ul>
+
+<h3> 2 500 ₽</h3>
+<a>Купить курс</a>
+    </div>
+    
+    <div class= kart2 >
+        <h2>Продвинутый HTML</h2>
+        <h4>Для продолжающих</h4>
+<img src="https://img.freepik.com/premium-vector/software-engineer-writing-code-computer-coder-programming-database-programmer-typing-script-solves-problems-algorithm-digital-development-flat-isolated-vector-illustration-white_633472-6162.jpg?semt=ais_hybrid&w=740" width="500px">
+        <ul>
+<li>Семантические теги HTML5</li>
+<li>Формы и валидация</li>
+<li>Таблицы и сложные структуры</li>
+        </ul>
+
+<h3> 4 500 ₽</h3>
+<a>Купить курс</a>
+    </div>
+    
+    <div class= kart2 >
+        <h2>HTML + CSS</h2>
+        <h4>Полный курс</h4>
+<img src="https://product.hubspot.com/hubfs/Modern_Java_at_HubSpot.jpg" width="500px">
+        <ul style="padding: 100px 20px 0px 30px;">
+<li>Верстка с нуля</li>
+<li>Flexbox и Grid</li>
+<li>Адаптивный дизайн</li>
+        </ul>
+
+<h3>9 900 ₽</h3>
+<a>Купить курс</a>
+    </div>
+</div>
+
+    <div class="poch" id="why">
+    <h1>Почему HTML так важен?</h1>
+    <p>HTML - это фундамент веб-разработки. Без него не существовало бы современных сайтов, приложений и многих других технологий.</p>
+    <p>Каждый день миллионы людей взаимодействуют с HTML, даже не замечая этого.</p>
+   </div>
+
+   <footer>
+    <table>
+            <tr>
+                    <td>© 2025 Учебный проект по HTML</td>
+                    <td>Создание сайтов с нуля</td>
+                    <td>Виталина Жилякова, Николай Шохин</td>
+            </tr>
+        </table>
+   </footer>
+</body>
+</html>
